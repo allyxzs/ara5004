@@ -1,0 +1,10 @@
+name: ara5004
+version: 0.1.0
+authors:
+  - allyxzs
+description: "2D Animation Curator — 2d animation curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5004, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5004:
+    main: src/main.cr
