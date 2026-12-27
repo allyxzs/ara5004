@@ -1,0 +1,33 @@
+{
+ "n": 5004,
+ "name": "2D Animation Curator",
+ "function": "2d animation curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#90e0a8",
+ "layout": "strip",
+ "port": 50040,
+ "defaults": [
+  30.0,
+  7.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  22.5,
+  3.75,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (animated scenes)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"34\" width=\"52\" height=\"40\" rx=\"8\" fill=\"none\" stroke=\"#90e0a8\" stroke-width=\"6\"/><rect x=\"46\" y=\"46\" width=\"52\" height=\"40\" rx=\"8\" fill=\"#90e0a8\" opacity=\"0.35\"/><path d=\"M30 94 h60\" stroke=\"#90e0a8\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
